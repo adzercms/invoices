@@ -1,5 +1,5 @@
 # adzercms/invoices
 
-Invoices to organizations: printed documents and confirmation by bank inflows
+Issues invoices and acts to companies and marks invoices paid by the bank statement
 
 Read-only package repository: changes go to the monorepository https://github.com/adzercms/adzercms.
